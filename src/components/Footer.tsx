@@ -1,8 +1,6 @@
 import {
-  FaInstagram,
   FaFacebookF,
   FaWhatsapp,
-  FaTiktok,
 } from "react-icons/fa";
 export default Footer;
 
